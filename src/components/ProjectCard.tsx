@@ -33,7 +33,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const BadgeIcon = badge.icon;
 
   return (
-    <article className="card-surface card-surface-hover flex h-full flex-col rounded-2xl p-5">
+    <article className="card-surface card-surface-hover flex h-full min-w-0 flex-col overflow-hidden rounded-2xl p-5">
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
           {project.logoUrl ? (
