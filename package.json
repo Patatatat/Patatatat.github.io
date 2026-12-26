@@ -1,0 +1,35 @@
+{
+  "name": "patatatat-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Andres Guluarte — Open-Source Developer Portfolio & GitHub Repository Showcase",
+  "license": "MIT",
+  "scripts": {
+    "sync": "node scripts/sync-github.mjs",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node scripts/prerender-routes.mjs",
+    "preview": "vite preview",
+    "privacy-scan": "node scripts/privacy-scan.mjs",
+    "verify-links": "node scripts/verify-links.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/jetbrains-mono": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.9",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.8.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.6"
+  }
+}

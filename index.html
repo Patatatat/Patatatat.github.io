@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andres Guluarte — Open-Source Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Centralized showcase of all public open-source web applications, desktop software, and GitHub repositories by Andres Guluarte (@Patatatat)."
+    />
+    <meta name="theme-color" content="#08090C" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Andres Guluarte — Open-Source Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore desktop software, live web applications, and open-source GitHub repositories built by Andres Guluarte (@Patatatat)."
+    />
+    <meta property="og:url" content="https://patatatat.github.io/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@AndresGuluarte" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var redirect = sessionStorage.getItem('gh-pages-redirect');
+          if (redirect) {
+            sessionStorage.removeItem('gh-pages-redirect');
+            if (redirect.startsWith('/') && redirect !== location.pathname + location.search + location.hash) {
+              history.replaceState(null, '', redirect);
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
